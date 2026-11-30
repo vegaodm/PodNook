@@ -69,7 +69,7 @@
   <header>
     <div class="logo">PodNook</div>
     <h1 id="pageTitle">Support</h1>
-    <div class="updated" id="pageUpdated">Version 1.3.0 · Last updated: November 29, 2026</div>
+    <div class="updated" id="pageUpdated">Version 1.3.1 · Last updated: November 29, 2026</div>
   </header>
 
   <div class="langbar" role="group" aria-label="Language">
@@ -164,6 +164,17 @@
               <li>While you scroll down the pill first shrinks into one icon on the left, mirroring settings on the right, then both icons hide and the list owns the bottom of the screen. Scrolling up brings the icons back; tap the icon or scroll to the top for the full pill.</li>
       </ul>
     </div>
+
+    <div class="card">
+      <h2>Alerts &amp; background refresh</h2>
+      <ul>
+        <li><strong>New episode alerts</strong> are off by default. Turning them on shows a short explanation, then iOS asks for permission; notifications are generated locally, with no server.</li>
+        <li><strong>Refresh in background</strong> is off by default and runs on Wi-Fi only. iOS may delay or skip it when the battery is low; PodNook never uses cellular data for background checks.</li>
+        <li>Settings → Notifications shows whether alerts are allowed and links to system settings when they are blocked, plus the time of the last background refresh.</li>
+        <li>Nothing is uploaded. With both options off the app keeps every feature.</li>
+      </ul>
+    </div>
+
 
 
     <div class="card">
@@ -297,6 +308,17 @@
       </ul>
     </div>
 
+    <div class="card">
+      <h2>新集提醒与后台刷新</h2>
+      <ul>
+        <li><strong>新集提醒默认关闭</strong>：开启时先显示说明，再由 iOS 申请权限；通知完全在本机生成，没有服务器。</li>
+        <li><strong>后台刷新默认关闭且仅限 Wi-Fi</strong>：iOS 可能在低电量时延迟或跳过；PodNook 不会用蜂窝数据做后台检查。</li>
+        <li>设置 → 通知 会显示权限状态（被拒时可跳系统设置），并显示上次后台刷新时间。</li>
+        <li>不上传任何数据；两项都关闭时功能完整。</li>
+      </ul>
+    </div>
+
+
 
     <div class="card">
       <h2>库与设置</h2>
@@ -427,6 +449,17 @@
               <li>Beim Scrollen nach unten schrumpft die Leiste zu einem Symbol links (spiegelbildlich zu den Einstellungen rechts), dann verschwinden beide Symbole und die Liste nutzt den unteren Rand. Hochscrollen holt die Symbole zurück, Tippen oder ganz nach oben die volle Leiste.</li>
       </ul>
     </div>
+
+    <div class="card">
+      <h2>Hinweise &amp; Hintergrundaktualisierung</h2>
+      <ul>
+        <li><strong>Folgen-Hinweise sind standardmäßig aus.</strong> Beim Aktivieren erscheint eine Erklärung, dann fragt iOS nach der Erlaubnis; Mitteilungen entstehen lokal, ohne Server.</li>
+        <li><strong>Hintergrundaktualisierung ist standardmäßig aus und nur im WLAN</strong> aktiv. iOS kann sie bei niedrigem Akku verzögern; mobil werden keine Daten geladen.</li>
+        <li>Einstellungen → Mitteilungen zeigt den Status und verlinkt die Systemeinstellungen sowie die letzte Hintergrundaktualisierung.</li>
+        <li>Nichts wird hochgeladen; ohne beide Optionen bleibt jede Funktion nutzbar.</li>
+      </ul>
+    </div>
+
 
 
     <div class="card">
@@ -559,6 +592,17 @@
       </ul>
     </div>
 
+    <div class="card">
+      <h2>Alertes et actualisation en arrière-plan</h2>
+      <ul>
+        <li><strong>Les alertes de nouveaux épisodes sont désactivées par défaut.</strong> Les activer affiche une explication, puis iOS demande l’autorisation ; les notifications sont locales, sans serveur.</li>
+        <li><strong>L’actualisation en arrière-plan est désactivée par défaut et réservée au Wi-Fi.</strong> iOS peut la retarder en cas de batterie faible ; aucune donnée mobile n’est utilisée.</li>
+        <li>Réglages → Notifications indique l’état de l’autorisation, propose les réglages système et la date de la dernière actualisation.</li>
+        <li>Rien n’est envoyé ; avec les deux options désactivées, toutes les fonctions restent disponibles.</li>
+      </ul>
+    </div>
+
+
 
     <div class="card">
       <h2>Bibliothèque et réglages</h2>
@@ -690,6 +734,17 @@
       </ul>
     </div>
 
+    <div class="card">
+      <h2>Avvisi e aggiornamento in background</h2>
+      <ul>
+        <li><strong>Gli avvisi nuovi episodi sono disattivati per impostazione predefinita.</strong> Attivandoli appare una spiegazione, poi iOS chiede il permesso; le notifiche sono locali, senza server.</li>
+        <li><strong>L’aggiornamento in background è disattivato e solo Wi-Fi.</strong> iOS può ritardarlo con batteria scarica; nessun dato cellulare viene usato.</li>
+        <li>Impostazioni → Notifiche mostra lo stato, collega le impostazioni di sistema e l’ultimo aggiornamento.</li>
+        <li>Nulla viene caricato; con entrambe le opzioni spente ogni funzione resta disponibile.</li>
+      </ul>
+    </div>
+
+
 
     <div class="card">
       <h2>Libreria e impostazioni</h2>
@@ -740,7 +795,7 @@
 
   <footer>
     <a href="./index.html">Privacy</a> · <a href="./support.html">Support</a>
-    <div style="margin-top:6px">© 2026 PodNook · v1.3.0</div>
+    <div style="margin-top:6px">© 2026 PodNook · v1.3.1</div>
   </footer>
 </div>
 
@@ -753,11 +808,11 @@
     var title = document.getElementById('pageTitle');
     var updated = document.getElementById('pageUpdated');
     var strings = {
-      en: { title: 'Support', updated: 'Version 1.3.0 · Last updated: November 29, 2026' },
-      zh: { title: '支持', updated: '版本 1.3.0 · 最后更新：2026 年 11 月 29 日' },
-      de: { title: 'Support', updated: 'Version 1.3.0 · Zuletzt aktualisiert: 29. November 2026' },
-      fr: { title: 'Assistance', updated: 'Version 1.3.0 · Dernière mise à jour : 29 novembre 2026' },
-      it: { title: 'Assistenza', updated: 'Versione 1.3.0 · Ultimo aggiornamento: 29 novembre 2026' }
+      en: { title: 'Support', updated: 'Version 1.3.1 · Last updated: November 29, 2026' },
+      zh: { title: '支持', updated: '版本 1.3.1 · 最后更新：2026 年 11 月 29 日' },
+      de: { title: 'Support', updated: 'Version 1.3.1 · Zuletzt aktualisiert: 29. November 2026' },
+      fr: { title: 'Assistance', updated: 'Version 1.3.1 · Dernière mise à jour : 29 novembre 2026' },
+      it: { title: 'Assistenza', updated: 'Versione 1.3.1 · Ultimo aggiornamento: 29 novembre 2026' }
     };
 
     function apply(lang) {
