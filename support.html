@@ -69,7 +69,7 @@
   <header>
     <div class="logo">PodNook</div>
     <h1 id="pageTitle">Support</h1>
-    <div class="updated" id="pageUpdated">Version 1.3.3 · Last updated: December 2, 2026</div>
+    <div class="updated" id="pageUpdated">Version 1.4.0 · Last updated: December 2, 2026</div>
   </header>
 
   <div class="langbar" role="group" aria-label="Language">
@@ -184,6 +184,15 @@
                 <li><strong>Widget and Siri</strong>: add the PodNook widget from the Home Screen gallery; “Play the latest episode” in Shortcuts or Siri opens the player through podnook://play/latest.</li>
       </ul>
     </div>
+
+    <div class="card">
+      <h2>Statistics and weekly review</h2>
+      <ul>
+        <li><strong>Statistics</strong>: Settings → Statistics shows this week’s listening time, finished episodes, a 7-day chart and your top shows. Everything stays on this device; data older than 365 days is dropped.</li>
+        <li><strong>Weekly review</strong>: opt in for a local notification every Monday at 09:00. Nothing is uploaded; turn it off and the schedule is cancelled.</li>
+      </ul>
+    </div>
+
 
 
 
@@ -300,6 +309,7 @@
       <h2>下载</h2>
       <ul>
         <li>点单集右侧箭头，进度显示在行内与 Downloads 页；删除下载后该条目也会从 Up Next 移除，不会继续播放已删除的音频。</li>
+        <li>设置 → 存储 可开启「仅 Wi-Fi 下载」（默认关闭），蜂窝下任务会停在“等待 Wi-Fi”；也可设置下载限速。</li>
         <li>断网或重启 App 后可续传。</li>
         <li>播放优先使用本地文件，离线也能听。</li>
         <li>同一行可取消；已完成的用垃圾桶删除。</li>
@@ -339,6 +349,15 @@
                 <li><strong>小组件与 Siri</strong>：主屏小组件库添加 PodNook；快捷指令/Siri 说“播放最新一集”会通过 podnook://play/latest 打开播放器。</li>
       </ul>
     </div>
+
+    <div class="card">
+      <h2>收听统计与本周回顾</h2>
+      <ul>
+        <li><strong>收听统计</strong>：设置 → 统计 显示本周时长、完成集数、7 天图表与常听节目；数据只在本机，超过 365 天自动清理。</li>
+        <li><strong>本周回顾</strong>：可选每周一 09:00 的本地通知，不上传任何数据；关闭即取消排程。</li>
+      </ul>
+    </div>
+
 
 
 
@@ -494,6 +513,15 @@
       </ul>
     </div>
 
+    <div class="card">
+      <h2>Statistik und Wochenrückblick</h2>
+      <ul>
+        <li><strong>Statistik</strong>: Einstellungen → Statistik zeigt Wochenzeit, beendete Folgen, 7-Tage-Diagramm und Top-Sendungen; alles lokal, älter als 365 Tage wird gelöscht.</li>
+        <li><strong>Wochenrückblick</strong>: optionale lokale Mitteilung montags 09:00; nichts wird hochgeladen.</li>
+      </ul>
+    </div>
+
+
 
 
 
@@ -647,6 +675,15 @@
                 <li><strong>Widget et Siri</strong> : ajoutez le widget PodNook depuis la galerie ; « Lire le dernier épisode » ouvre le lecteur via podnook://play/latest.</li>
       </ul>
     </div>
+
+    <div class="card">
+      <h2>Statistiques et récap hebdomadaire</h2>
+      <ul>
+        <li><strong>Statistiques</strong> : Réglages → Statistiques affiche le temps de la semaine, les épisodes terminés, un graphique sur 7 jours et vos meilleures émissions ; tout reste local et les données de plus de 365 jours sont supprimées.</li>
+        <li><strong>Récap hebdomadaire</strong> : notification locale facultative le lundi à 09:00 ; rien n’est envoyé.</li>
+      </ul>
+    </div>
+
 
 
 
@@ -802,6 +839,15 @@
       </ul>
     </div>
 
+    <div class="card">
+      <h2>Statistiche e riepilogo settimanale</h2>
+      <ul>
+        <li><strong>Statistiche</strong>: Impostazioni → Statistiche mostra tempo settimanale, episodi completati, grafico 7 giorni e programmi top; tutto locale, oltre 365 giorni viene eliminato.</li>
+        <li><strong>Riepilogo settimanale</strong>: notifica locale opzionale il lunedì alle 09:00; nulla viene caricato.</li>
+      </ul>
+    </div>
+
+
 
 
 
@@ -855,7 +901,7 @@
 
   <footer>
     <a href="./index.html">Privacy</a> · <a href="./support.html">Support</a>
-    <div style="margin-top:6px">© 2026 PodNook · v1.3.3</div>
+    <div style="margin-top:6px">© 2026 PodNook · v1.4.0</div>
   </footer>
 </div>
 
@@ -868,11 +914,11 @@
     var title = document.getElementById('pageTitle');
     var updated = document.getElementById('pageUpdated');
     var strings = {
-      en: { title: 'Support', updated: 'Version 1.3.3 · Last updated: December 2, 2026' },
-      zh: { title: '支持', updated: '版本 1.3.3 · 最后更新：2026 年 12 月 2 日' },
-      de: { title: 'Support', updated: 'Version 1.3.3 · Zuletzt aktualisiert: 2. Dezember 2026' },
-      fr: { title: 'Assistance', updated: 'Version 1.3.3 · Dernière mise à jour : 2 décembre 2026' },
-      it: { title: 'Assistenza', updated: 'Versione 1.3.3 · Ultimo aggiornamento: 2 dicembre 2026' }
+      en: { title: 'Support', updated: 'Version 1.4.0 · Last updated: December 2, 2026' },
+      zh: { title: '支持', updated: '版本 1.4.0 · 最后更新：2026 年 12 月 2 日' },
+      de: { title: 'Support', updated: 'Version 1.4.0 · Zuletzt aktualisiert: 2. Dezember 2026' },
+      fr: { title: 'Assistance', updated: 'Version 1.4.0 · Dernière mise à jour : 2 décembre 2026' },
+      it: { title: 'Assistenza', updated: 'Versione 1.4.0 · Ultimo aggiornamento: 2 dicembre 2026' }
     };
 
     function apply(lang) {
