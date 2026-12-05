@@ -69,7 +69,7 @@
   <header>
     <div class="logo">PodNook</div>
     <h1 id="pageTitle">Support</h1>
-    <div class="updated" id="pageUpdated">Version 1.4.1 · Last updated: December 4, 2026</div>
+    <div class="updated" id="pageUpdated">Version 1.4.2 · Last updated: December 6, 2026</div>
   </header>
 
   <div class="langbar" role="group" aria-label="Language">
@@ -84,7 +84,7 @@
   <div data-lang="en">
     <div class="card hero">
       <h2>Need help?</h2>
-      <p>PodNook 1.4.1 is available in English, German, French and Italian. Most questions are answered below.
+      <p>PodNook 1.4.2 is available in English, German, French and Italian. Most questions are answered below.
         If not, email <a href="mailto:vegaodm@outlook.com">vegaodm@outlook.com</a> with your iOS version,
         the feed URL and what you tapped right before the problem.</p>
     </div>
@@ -148,6 +148,7 @@
         <li>Cancel in-flight downloads from the row; delete finished ones with the trash button. Deleting a download also removes it from Up Next, so playback never continues into audio you removed.</li>
         <li><strong>Settings → Delete All Downloads</strong> clears audio and also removes songs you saved to Favorites from a download; <strong>Clear Artwork Cache</strong> clears images.</li>
         <li>Failed transfers sit under <strong>Needs attention</strong> with the reason; <strong>Retry all</strong> requeues them.</li>
+        <li>The top of Downloads summarises what is held up — waiting for Wi-Fi, paused, needs attention — and the failure count retries them all in one tap.</li>
       </ul>
     </div>
 
@@ -171,6 +172,8 @@
         <li><strong>New episode alerts</strong> are off by default. Turning them on shows a short explanation, then iOS asks for permission; notifications are generated locally, with no server.</li>
         <li><strong>Refresh in background</strong> is off by default and runs on Wi-Fi only. iOS may delay or skip it when the battery is low; PodNook never uses cellular data for background checks.</li>
         <li>Settings → Notifications shows whether alerts are allowed and links to system settings when they are blocked, plus the time of the last background refresh.</li>
+        <li>Settings → Notifications shows whether alerts are allowed and links to system settings when they are blocked, plus the time of the last background refresh. If permission is denied the alert switch stays off.</li>
+        <li><strong>Tapping a banner opens its screen</strong>: a new episode alert opens that show, the weekly review opens Statistics. This also works when the tap launches the app.</li>
         <li>Nothing is uploaded. With both options off the app keeps every feature.</li>
       </ul>
     </div>
@@ -251,7 +254,7 @@
   <div data-lang="zh" hidden>
     <div class="card hero">
       <h2>需要帮助？</h2>
-      <p>PodNook 1.4.1 已支持英语、德语、法语和意大利语界面。多数问题可在下面找到答案；
+      <p>PodNook 1.4.2 已支持英语、德语、法语和意大利语界面。多数问题可在下面找到答案；
         否则请发邮件到 <a href="mailto:vegaodm@outlook.com">vegaodm@outlook.com</a>，
         并附上 iOS 版本、feed 地址与出错前的操作步骤。</p>
     </div>
@@ -315,6 +318,7 @@
         <li>同一行可取消；已完成的用垃圾桶删除。</li>
         <li><strong>Settings → Delete All Downloads</strong> 清空音频，并同时移除“从下载加入收藏”的歌曲；<strong>Clear Artwork Cache</strong> 清封面缓存。</li>
         <li>失败的下载归入 <strong>Needs attention</strong> 并显示原因，点 <strong>Retry all</strong> 可全部重试。</li>
+        <li>下载页顶部会汇总当前受阻的数量（等待 Wi-Fi / 已暂停 / 需处理），点「需处理」可一次性全部重试。</li>
       </ul>
     </div>
 
@@ -336,6 +340,8 @@
         <li><strong>新集提醒默认关闭</strong>：开启时先显示说明，再由 iOS 申请权限；通知完全在本机生成，没有服务器。</li>
         <li><strong>后台刷新默认关闭且仅限 Wi-Fi</strong>：iOS 可能在低电量时延迟或跳过；PodNook 不会用蜂窝数据做后台检查。</li>
         <li>设置 → 通知 会显示权限状态（被拒时可跳系统设置），并显示上次后台刷新时间。</li>
+        <li>设置 → 通知 会显示权限状态（被拒时可跳系统设置），并显示上次后台刷新时间；权限被拒时提醒开关保持关闭。</li>
+        <li><strong>点击通知直达</strong>：点新集提醒进入该节目，点本周回顾进入统计页；被通知冷启动时同样生效。</li>
         <li>不上传任何数据；两项都关闭时功能完整。</li>
       </ul>
     </div>
@@ -414,7 +420,7 @@
   <div data-lang="de" hidden>
     <div class="card hero">
       <h2>Brauchst du Hilfe?</h2>
-      <p>PodNook 1.4.1 ist auf Deutsch, Englisch, Französisch und Italienisch verfügbar. Die meisten Fragen werden unten beantwortet.
+      <p>PodNook 1.4.2 ist auf Deutsch, Englisch, Französisch und Italienisch verfügbar. Die meisten Fragen werden unten beantwortet.
         Sonst schreib an <a href="mailto:vegaodm@outlook.com">vegaodm@outlook.com</a> mit iOS-Version, Feed-URL und den Schritten davor.</p>
     </div>
 
@@ -477,6 +483,7 @@
         <li>Laufende Downloads in der Zeile abbrechen, fertige mit dem Papierkorb löschen.</li>
         <li><strong>Einstellungen → Alle Downloads löschen</strong>; <strong>Cover-Cache leeren</strong>.</li>
         <li>Fehlgeschlagene Downloads stehen unter <strong>Zu prüfen</strong> mit Grund; <strong>Alle wiederholen</strong> startet sie neu.</li>
+        <li>Oben in Downloads steht, was hängt — wartet auf WLAN, pausiert, zu prüfen — und die Fehlerzahl wiederholt alle mit einem Tipp.</li>
       </ul>
     </div>
 
@@ -499,6 +506,8 @@
         <li><strong>Folgen-Hinweise sind standardmäßig aus.</strong> Beim Aktivieren erscheint eine Erklärung, dann fragt iOS nach der Erlaubnis; Mitteilungen entstehen lokal, ohne Server.</li>
         <li><strong>Hintergrundaktualisierung ist standardmäßig aus und nur im WLAN</strong> aktiv. iOS kann sie bei niedrigem Akku verzögern; mobil werden keine Daten geladen.</li>
         <li>Einstellungen → Mitteilungen zeigt den Status und verlinkt die Systemeinstellungen sowie die letzte Hintergrundaktualisierung.</li>
+        <li>Einstellungen → Mitteilungen zeigt den Status und verlinkt die Systemeinstellungen sowie die letzte Hintergrundaktualisierung. Ohne Erlaubnis bleibt der Schalter aus.</li>
+        <li><strong>Ein Tipp auf die Mitteilung öffnet den passenden Bildschirm</strong>: Folge-Hinweis öffnet die Sendung, Wochenrückblick die Statistik – auch beim Start aus der Mitteilung.</li>
         <li>Nichts wird hochgeladen; ohne beide Optionen bleibt jede Funktion nutzbar.</li>
       </ul>
     </div>
@@ -577,7 +586,7 @@
   <div data-lang="fr" hidden>
     <div class="card hero">
       <h2>Besoin d’aide ?</h2>
-      <p>PodNook 1.4.1 est disponible en français, anglais, allemand et italien. La plupart des réponses sont ci-dessous.
+      <p>PodNook 1.4.2 est disponible en français, anglais, allemand et italien. La plupart des réponses sont ci-dessous.
         Sinon écrivez à <a href="mailto:vegaodm@outlook.com">vegaodm@outlook.com</a> avec la version iOS, l’URL du flux et les étapes précédentes.</p>
     </div>
 
@@ -640,6 +649,7 @@
         <li>Annulez un téléchargement en cours depuis la ligne ; supprimez un terminé avec la corbeille.</li>
         <li><strong>Réglages → Supprimer tous les téléchargements</strong> ; <strong>Vider le cache des pochettes</strong>.</li>
         <li>Les téléchargements en échec sont sous <strong>À traiter</strong> avec la cause ; <strong>Tout réessayer</strong> les relance.</li>
+        <li>En haut de Téléchargements, un résumé indique ce qui bloque — attente du Wi-Fi, en pause, à traiter — et le compteur d’échecs relance tout d’un geste.</li>
       </ul>
     </div>
 
@@ -662,6 +672,8 @@
         <li><strong>Les alertes de nouveaux épisodes sont désactivées par défaut.</strong> Les activer affiche une explication, puis iOS demande l’autorisation ; les notifications sont locales, sans serveur.</li>
         <li><strong>L’actualisation en arrière-plan est désactivée par défaut et réservée au Wi-Fi.</strong> iOS peut la retarder en cas de batterie faible ; aucune donnée mobile n’est utilisée.</li>
         <li>Réglages → Notifications indique l’état de l’autorisation, propose les réglages système et la date de la dernière actualisation.</li>
+        <li>Réglages → Notifications indique l’état de l’autorisation, propose les réglages système et la date de la dernière actualisation. Sans autorisation, l’interrupteur reste désactivé.</li>
+        <li><strong>Toucher la notification ouvre l’écran concerné</strong> : l’alerte d’épisode ouvre l’émission, le récap ouvre les statistiques — même quand la notification lance l’app.</li>
         <li>Rien n’est envoyé ; avec les deux options désactivées, toutes les fonctions restent disponibles.</li>
       </ul>
     </div>
@@ -740,7 +752,7 @@
   <div data-lang="it" hidden>
     <div class="card hero">
       <h2>Serve aiuto?</h2>
-      <p>PodNook 1.4.1 è disponibile in italiano, inglese, tedesco e francese. La maggior parte delle risposte è qui sotto.
+      <p>PodNook 1.4.2 è disponibile in italiano, inglese, tedesco e francese. La maggior parte delle risposte è qui sotto.
         Altrimenti scrivi a <a href="mailto:vegaodm@outlook.com">vegaodm@outlook.com</a> con versione iOS, URL del feed e passaggi precedenti.</p>
     </div>
 
@@ -803,6 +815,7 @@
         <li>Annulla i download in corso dalla riga; elimina i completati col cestino.</li>
         <li><strong>Impostazioni → Elimina tutti i download</strong>; <strong>Svuota cache copertine</strong>.</li>
         <li>I download falliti sono in <strong>Da controllare</strong> con il motivo; <strong>Riprova tutto</strong> li riavvia.</li>
+        <li>In cima a Download un riepilogo mostra cosa è fermo — in attesa del Wi-Fi, in pausa, da controllare — e il conteggio degli errori riprova tutto con un tocco.</li>
       </ul>
     </div>
 
@@ -825,6 +838,8 @@
         <li><strong>Gli avvisi nuovi episodi sono disattivati per impostazione predefinita.</strong> Attivandoli appare una spiegazione, poi iOS chiede il permesso; le notifiche sono locali, senza server.</li>
         <li><strong>L’aggiornamento in background è disattivato e solo Wi-Fi.</strong> iOS può ritardarlo con batteria scarica; nessun dato cellulare viene usato.</li>
         <li>Impostazioni → Notifiche mostra lo stato, collega le impostazioni di sistema e l’ultimo aggiornamento.</li>
+        <li>Impostazioni → Notifiche mostra lo stato, collega le impostazioni di sistema e l’ultimo aggiornamento. Senza permesso l’interruttore resta spento.</li>
+        <li><strong>Toccando la notifica si apre la schermata giusta</strong>: l’avviso apre il programma, il riepilogo apre le statistiche — anche quando è la notifica ad avviare l’app.</li>
         <li>Nulla viene caricato; con entrambe le opzioni spente ogni funzione resta disponibile.</li>
       </ul>
     </div>
@@ -901,7 +916,7 @@
 
   <footer>
     <a href="./index.html">Privacy</a> · <a href="./support.html">Support</a>
-    <div style="margin-top:6px">© 2026 PodNook · v1.4.1</div>
+    <div style="margin-top:6px">© 2026 PodNook · v1.4.2</div>
   </footer>
 </div>
 
@@ -914,11 +929,11 @@
     var title = document.getElementById('pageTitle');
     var updated = document.getElementById('pageUpdated');
     var strings = {
-      en: { title: 'Support', updated: 'Version 1.4.1 · Last updated: December 4, 2026' },
-      zh: { title: '支持', updated: '版本 1.4.1 · 最后更新：2026 年 12 月 4 日' },
-      de: { title: 'Support', updated: 'Version 1.4.1 · Zuletzt aktualisiert: 4. Dezember 2026' },
-      fr: { title: 'Assistance', updated: 'Version 1.4.1 · Dernière mise à jour : 4 décembre 2026' },
-      it: { title: 'Assistenza', updated: 'Versione 1.4.1 · Ultimo aggiornamento: 4 dicembre 2026' }
+      en: { title: 'Support', updated: 'Version 1.4.2 · Last updated: December 6, 2026' },
+      zh: { title: '支持', updated: '版本 1.4.2 · 最后更新：2026 年 12 月 6 日' },
+      de: { title: 'Support', updated: 'Version 1.4.2 · Zuletzt aktualisiert: 6. Dezember 2026' },
+      fr: { title: 'Assistance', updated: 'Version 1.4.2 · Dernière mise à jour : 6 décembre 2026' },
+      it: { title: 'Assistenza', updated: 'Versione 1.4.2 · Ultimo aggiornamento: 6 dicembre 2026' }
     };
 
     function apply(lang) {
