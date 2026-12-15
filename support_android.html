@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Support · PodNook</title>
+<meta name="description" content="PodNook support: subscribe, import OPML, downloads, background playback, troubleshooting.">
+<meta name="theme-color" content="#0A5BFF">
+<style>
+  :root {
+    --bg: #f5f5f7; --card: #ffffff; --text: #1d1d1f; --muted: #6e6e73;
+    --accent: #0a5bff; --border: #d2d2d7; --chip: #eef2ff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0b0b10; --card: #16161c; --text: #f5f5f7; --muted: #9a9aa5;
+      --accent: #7db4ff; --border: #2a2a32; --chip: #1b2440;
+    }
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: var(--bg); color: var(--text); line-height: 1.7;
+    -webkit-text-size-adjust: 100%; padding: 0 16px 60px;
+  }
+  .container { max-width: 780px; margin: 0 auto; }
+  header { text-align: center; padding: 44px 0 18px; }
+  header .logo { font-size: 14px; font-weight: 700; color: var(--accent); letter-spacing: 1.5px; text-transform: uppercase; }
+  header h1 { font-size: 30px; font-weight: 700; margin-top: 10px; letter-spacing: -0.6px; }
+  header .updated { margin-top: 8px; font-size: 13px; color: var(--muted); }
+  .langbar { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; padding: 4px 0 22px; }
+  .langbar button {
+    font: inherit; font-size: 12.5px; font-weight: 600; cursor: pointer;
+    padding: 6px 13px; border-radius: 999px;
+    border: 1px solid var(--border); background: var(--card); color: var(--muted);
+  }
+  .langbar button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: 26px; margin-bottom: 16px; }
+  .hero { background: var(--chip); border-color: transparent; }
+  h2 { font-size: 19px; font-weight: 700; margin: 0 0 10px; letter-spacing: -0.2px; }
+  h3 { font-size: 15px; font-weight: 600; margin: 20px 0 6px; }
+  p, li { font-size: 15px; }
+  p + p { margin-top: 10px; }
+  ul, ol { margin: 8px 0 0 22px; }
+  li + li { margin-top: 6px; }
+  code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; padding: 1px 5px; border-radius: 5px; background: var(--chip); }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .muted { color: var(--muted); font-size: 13.5px; }
+  .steps { counter-reset: step; list-style: none; margin-left: 0; }
+  .steps li { counter-increment: step; position: relative; padding-left: 36px; margin-top: 12px; }
+  .steps li::before {
+    content: counter(step); position: absolute; left: 0; top: 1px;
+    width: 24px; height: 24px; border-radius: 50%;
+    background: var(--accent); color: #fff; font-size: 13px; font-weight: 700;
+    text-align: center; line-height: 24px;
+  }
+  table { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 14px; }
+  th, td { text-align: left; padding: 10px 8px; border-bottom: 1px solid var(--border); vertical-align: top; }
+  th { font-weight: 600; color: var(--muted); font-size: 12.5px; text-transform: uppercase; letter-spacing: 0.4px; }
+  td:first-child { width: 44%; }
+  footer { text-align: center; color: var(--muted); font-size: 13px; padding-top: 26px; }
+  footer a { margin: 0 6px; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <div class="logo">PodNook</div>
+    <h1 id="pageTitle">Support</h1>
+    <div class="updated" id="pageUpdated">Version 1.5.2 · Last updated: December 14, 2026</div>
+  </header>
+
+  <div class="langbar" role="group" aria-label="Language">
+    <button type="button" id="btn-en" aria-pressed="true">English</button>
+    <button type="button" id="btn-zh" aria-pressed="false">中文</button>
+    <button type="button" id="btn-de" aria-pressed="false">Deutsch</button>
+    <button type="button" id="btn-fr" aria-pressed="false">Français</button>
+    <button type="button" id="btn-it" aria-pressed="false">Italiano</button>
+  </div>
+
+
+  <!-- ============================ ENGLISH ============================ -->
+  <div data-lang="en">
+
+    <div class="card hero">
+      <h2>Need help?</h2>
+      <p>PodNook for Android is available in English, German, French, Chinese and Italian. Most questions are
+        answered below. If not, email <a href="mailto:vegaodm@outlook.com">vegaodm@outlook.com</a> with your
+        Android version, the feed URL and what you tapped right before the problem.</p>
+    </div>
+    <div class="card">
+      <h2>Getting started</h2>
+      <h3>Subscribe to a podcast</h3>
+      <p>Tap <strong>+</strong> in the Library, paste an RSS/Atom URL and tap <strong>Subscribe</strong>.
+        The feed is fetched once and stored locally.</p>
+      <h3>Import an OPML export</h3>
+      <p>Settings → <strong>Import OPML</strong>, then pick the file with the Android file picker.
+        Imports run three feeds at a time, skip shows already in your library and list broken feeds at the end.</p>
+      <h3>Rename a show</h3>
+      <p>Open a show and tap the pencil icon in its header. You can restore the original feed title there.</p>
+      <h3>Refresh</h3>
+      <p>Pull down on the Library, or tap the refresh button. PodNook also refreshes on launch and when you return after 15 minutes.</p>
+    </div>
+    <div class="card">
+      <h2>Playback</h2>
+      <p>Playback continues with the screen off via an Android media foreground service. Lock-screen controls and
+        headset buttons work. Use the player for speed (0.8–2×), ±10 s skips, chapters, sleep timer, favorites and the smart queue.</p>
+      <p>An external <code>podnook://play/latest</code> link opens the player directly.</p>
+    </div>
+    <div class="card">
+      <h2>Downloads</h2>
+      <p>Downloads resume after interruptions. Settings has <strong>Download on Wi-Fi only</strong> (off by default)
+        and a download speed limit. The Downloads tab shows queued, paused and failed items; a failed count retries them all in one tap.</p>
+    </div>
+    <div class="card">
+      <h2>Background refresh</h2>
+      <p><strong>Refresh in background</strong> is off by default. When enabled, WorkManager fetches your feeds every
+        few hours on any network. Android may delay or skip the job when the device is in power saving mode; disabling
+        the switch cancels it. There are no local notifications and no weekly review alert on Android.</p>
+    </div>
+    <div class="card">
+      <h2>Favorites, library and settings</h2>
+      <p>The bottom Material 3 navigation bar switches between Library, Favorites, Downloads and Settings (a side rail
+        appears on wide screens). Library chips filter by unplayed, downloaded or favorites; show pages sort by newest,
+        oldest or shortest. Settings exports OPML to the app’s own storage, clears the artwork cache and shows privacy/support links.</p>
+    </div>
+    <div class="card">
+      <h2>Statistics</h2>
+      <p>Statistics charts weekly, monthly and six-month listening. Swipe the chart to browse other weeks.
+        Everything is computed on-device.</p>
+    </div>
+    <div class="card">
+      <h2>Troubleshooting</h2>
+      <table>
+        <tr><th>Problem</th><th>What to do</th></tr>
+        <tr><td>Downloads stuck “waiting for Wi-Fi”</td><td>Turn off <em>Download on Wi-Fi only</em> in Settings, or connect to Wi-Fi.</td></tr>
+        <tr><td>Download stops part-way</td><td>Tap retry; PodNook resumes from the bytes it has, or restarts if the host cannot resume.</td></tr>
+        <tr><td>Background refresh never fires</td><td>Check the switch; Android battery optimization may delay the job. Foreground refresh on launch still works.</td></tr>
+        <tr><td>App feels slow or shows a black screen</td><td>Install the Release APK. Debug builds are JIT-compiled and much slower.</td></tr>
+      </table>
+    </div>
+    <div class="card">
+      <h2>FAQ</h2>
+      <p><strong>Does PodNook collect data?</strong> No — no account, tracking, ads or analytics. See the
+        <a href="./index_android.html">privacy policy</a>.</p>
+      <p><strong>Android Auto, sync, OPML sharing, widget or Siri?</strong> Not available in the Android version.
+        Sleep timer, chapters, smart queues and deep links are supported.</p>
+    </div>
+    <div class="card">
+      <h2>Contact</h2>
+      <p>Email <a href="mailto:vegaodm@outlook.com">vegaodm@outlook.com</a>. Include your Android version, PodNook
+        version (Settings → Version), the feed URL and reproduction steps. Screenshots help.</p>
+    </div>
+
+  </div>
+
+
+  <div data-lang="zh" hidden>
+
+    <div class="card hero">
+      <h2>需要帮助？</h2>
+      <p>Android 版 PodNook 支持英语、德语、法语、中文和意大利语。多数问题可在下面找到答案；
+        若没有，请发邮件到 <a href="mailto:vegaodm@outlook.com">vegaodm@outlook.com</a>，并附上 Android 版本、
+        feed 地址与出错前的操作步骤。</p>
+    </div>
+    <div class="card">
+      <h2>快速开始</h2>
+      <h3>订阅播客</h3>
+      <p>在资料库点 <strong>+</strong>，粘贴 RSS/Atom 地址，点 <strong>订阅</strong>；PodNook 会抓取一次并保存到本机。</p>
+      <h3>导入 OPML</h3>
+      <p>设置 → <strong>导入 OPML</strong>，用系统文件选择器选取文件。每次导入三个订阅，跳过已存在的节目，最后列出失败的 feed。</p>
+      <h3>重命名节目</h3>
+      <p>打开节目页，点标题栏的铅笔图标；在那里可以恢复原始标题。</p>
+      <h3>刷新</h3>
+      <p>在资料库下拉，或点刷新按钮。应用启动以及离开 15 分钟后返回时也会刷新。</p>
+    </div>
+    <div class="card">
+      <h2>播放</h2>
+      <p>通过 Android 媒体前台服务，锁屏后仍能继续播放；锁屏控件与耳机按键可用。播放器提供 0.8–2× 速度、
+        ±10 秒跳转、章节、睡眠定时、收藏和智能队列。</p>
+      <p>外部 <code>podnook://play/latest</code> 链接可直接打开播放器。</p>
+    </div>
+    <div class="card">
+      <h2>下载</h2>
+      <p>下载支持断点续传。设置里有<strong>仅 Wi-Fi 下载</strong>（默认关闭）和下载限速。下载页显示排队、暂停和失败项；
+        点失败数量可一次性全部重试。</p>
+    </div>
+    <div class="card">
+      <h2>后台刷新</h2>
+      <p><strong>后台刷新</strong>默认关闭。开启后 WorkManager 每数小时在任意网络下请求你的 feed；
+        Android 在省电模式下可能延迟或跳过；关闭开关即取消任务。Android 版没有本地通知，也没有每周回顾提醒。</p>
+    </div>
+    <div class="card">
+      <h2>收藏、资料库与设置</h2>
+      <p>底部 Material 3 导航栏切换资料库、收藏、下载和设置（宽屏显示侧边栏）。资料库可按未播放、已下载、收藏筛选；
+        节目页可按最新、最旧、最短排序。设置中可导出 OPML 到应用存储、清除封面缓存、查看隐私与支持链接。</p>
+    </div>
+    <div class="card">
+      <h2>统计</h2>
+      <p>统计提供周、月、半年收听图表；左右滑动可浏览其他周。全部在本机计算。</p>
+    </div>
+    <div class="card">
+      <h2>疑难排查</h2>
+      <table>
+        <tr><th>问题</th><th>处理办法</th></tr>
+        <tr><td>下载一直"等待 Wi-Fi"</td><td>在设置里关闭<em>仅 Wi-Fi 下载</em>，或连接 Wi-Fi。</td></tr>
+        <tr><td>下载中途停止</td><td>点重试；PodNook 会从已有字节续传，主机不支持时重新下载。</td></tr>
+        <tr><td>后台刷新从不触发</td><td>检查开关；Android 省电策略可能延迟任务。启动应用时的前台刷新仍然有效。</td></tr>
+        <tr><td>应用卡顿或黑屏</td><td>请安装 Release 包；Debug 包是 JIT 编译，明显更慢。</td></tr>
+      </table>
+    </div>
+    <div class="card">
+      <h2>常见问题</h2>
+      <p><strong>会收集数据吗？</strong>不会，详见<a href="./index_android.html">隐私政策</a>。</p>
+      <p><strong>支持 Android Auto / 同步 / OPML 分享 / 小组件 / Siri 吗？</strong>Android 版暂不支持；睡眠定时、章节、智能队列和深链可用。</p>
+    </div>
+    <div class="card">
+      <h2>联系</h2>
+      <p>发邮件到 <a href="mailto:vegaodm@outlook.com">vegaodm@outlook.com</a>，请附上 Android 版本、
+        PodNook 版本（设置 → 版本）、feed 地址与复现步骤；有截图更好。</p>
+    </div>
+
+  </div>
+
+
+  <div data-lang="de" hidden>
+
+    <div class="card hero">
+      <h2>Brauchst du Hilfe?</h2>
+      <p>PodNook für Android ist auf Deutsch, Englisch, Französisch, Chinesisch und Italienisch verfügbar.
+        Die meisten Fragen sind unten beantwortet. Sonst schreib an
+        <a href="mailto:vegaodm@outlook.com">vegaodm@outlook.com</a> mit Android-Version, Feed-URL und den Schritten davor.</p>
+    </div>
+    <div class="card">
+      <h2>Erste Schritte</h2>
+      <h3>Podcast abonnieren</h3>
+      <p>In der Mediathek <strong>+</strong> tippen, RSS/Atom-URL einfügen und <strong>Abonnieren</strong> wählen.
+        Der Feed wird einmal geladen und lokal gespeichert.</p>
+      <h3>OPML importieren</h3>
+      <p>Einstellungen → <strong>OPML importieren</strong>, Datei mit dem Android-Dateiauswähler wählen.
+        Es werden jeweils drei Feeds importiert; bereits vorhandene Sendungen werden übersprungen, fehlerhafte am Ende gelistet.</p>
+      <h3>Sendung umbenennen</h3>
+      <p>Sendung öffnen und das Stiftsymbol in der Kopfzeile tippen. Dort kann der ursprüngliche Titel wiederhergestellt werden.</p>
+      <h3>Aktualisieren</h3>
+      <p>In der Mediathek nach unten ziehen oder den Aktualisieren-Button tippen. Beim Start und nach 15 Minuten
+        Abwesenheit wird ebenfalls aktualisiert.</p>
+    </div>
+    <div class="card">
+      <h2>Wiedergabe</h2>
+      <p>Die Wiedergabe läuft über einen Android-Media-Foreground-Dienst auch bei ausgeschaltetem Bildschirm weiter.
+        Sperrbildschirm-Steuerung und Headset-Tasten funktionieren. Der Player bietet Geschwindigkeit (0,8–2×),
+        ±10 Sekunden, Kapitel, Sleep-Timer, Favoriten und intelligente Warteschlange.</p>
+      <p>Ein externer <code>podnook://play/latest</code>-Link öffnet den Player direkt.</p>
+    </div>
+    <div class="card">
+      <h2>Downloads</h2>
+      <p>Downloads werden fortgesetzt. Einstellungen bietet <strong>Nur im WLAN laden</strong> (standardmäßig aus)
+        und ein Download-Geschwindigkeitslimit. Auf der Download-Seite siehst du wartende, pausierte und fehlgeschlagene
+        Einträge; ein Tippen auf die Fehleranzahl startet alle erneut.</p>
+    </div>
+    <div class="card">
+      <h2>Hintergrundaktualisierung</h2>
+      <p><strong>Im Hintergrund aktualisieren</strong> ist standardmäßig aus. Wenn aktiviert, ruft WorkManager deine
+        Feeds alle paar Stunden in jedem Netz ab. Android kann den Auftrag im Energiesparmodus verzögern oder überspringen;
+        Ausschalten bricht ihn ab. Es gibt keine lokalen Benachrichtigungen und keinen Wochenrückblick unter Android.</p>
+    </div>
+    <div class="card">
+      <h2>Favoriten, Mediathek, Einstellungen</h2>
+      <p>Die Material-3-Navigationsleiste wechselt zwischen Mediathek, Favoriten, Downloads und Einstellungen
+        (auf breiten Bildschirmen eine Seitenleiste). Chips filtern nach ungespielt, heruntergeladen und Favoriten;
+        Sendungen sortieren nach neuestem, ältestem oder kürzestem Episoden. Einstellungen exportiert OPML in den
+        App-Speicher, leert den Cover-Cache und zeigt Datenschutz-/Support-Links.</p>
+    </div>
+    <div class="card">
+      <h2>Statistik</h2>
+      <p>Die Statistik zeigt Wochen-, Monats- und Halbjahres-Hörzeiten. Wische im Diagramm, um andere Wochen zu sehen.
+        Alles wird lokal berechnet.</p>
+    </div>
+    <div class="card">
+      <h2>Fehlerbehebung</h2>
+      <table>
+        <tr><th>Problem</th><th>Lösung</th></tr>
+        <tr><td>Downloads bleiben „warten auf WLAN“</td><td><em>Nur im WLAN laden</em> in den Einstellungen ausschalten oder WLAN verbinden.</td></tr>
+        <tr><td>Download bricht mittendrin ab</td><td>Erneut versuchen; PodNook setzt fort oder lädt neu, wenn der Host kein Resume unterstützt.</td></tr>
+        <tr><td>Hintergrundaktualisierung läuft nie</td><td>Schalter prüfen; die Energieverwaltung kann den Auftrag verzögern. Die Aktualisierung beim Start funktioniert weiterhin.</td></tr>
+        <tr><td>App langsam oder schwarzer Bildschirm</td><td>Release-APK installieren; Debug-Builds sind JIT-kompiliert und deutlich langsamer.</td></tr>
+      </table>
+    </div>
+    <div class="card">
+      <h2>FAQ</h2>
+      <p><strong>Sammelt PodNook Daten?</strong> Nein – kein Konto, Tracking, Werbung oder Analyse. Siehe
+        <a href="./index_android.html">Datenschutz</a>.</p>
+      <p><strong>Android Auto, Sync, OPML-Teilen, Widget oder Siri?</strong> In der Android-Version nicht verfügbar.
+        Sleep-Timer, Kapitel, intelligente Warteschlange und Deep Links werden unterstützt.</p>
+    </div>
+    <div class="card">
+      <h2>Kontakt</h2>
+      <p>E-Mail an <a href="mailto:vegaodm@outlook.com">vegaodm@outlook.com</a> mit Android-Version,
+        PodNook-Version (Einstellungen → Version), Feed-URL und Schritten. Screenshots helfen.</p>
+    </div>
+
+  </div>
+
+
+  <div data-lang="fr" hidden>
+
+    <div class="card hero">
+      <h2>Besoin d’aide ?</h2>
+      <p>PodNook pour Android est disponible en français, anglais, allemand, chinois et italien.
+        La plupart des réponses sont ci-dessous. Sinon écrivez à
+        <a href="mailto:vegaodm@outlook.com">vegaodm@outlook.com</a> avec la version Android, l’URL du flux et les étapes précédentes.</p>
+    </div>
+    <div class="card">
+      <h2>Premiers pas</h2>
+      <h3>S’abonner à un podcast</h3>
+      <p>Dans la bibliothèque, touchez <strong>+</strong>, collez une URL RSS/Atom et touchez <strong>S’abonner</strong>.
+        Le flux est récupéré une fois et stocké localement.</p>
+      <h3>Importer un OPML</h3>
+      <p>Réglages → <strong>Importer un OPML</strong>, puis choisissez le fichier avec le sélecteur Android.
+        Trois flux sont importés à la fois ; les émissions déjà présentes sont ignorées et les flux en échec sont listés à la fin.</p>
+      <h3>Renommer une émission</h3>
+      <p>Ouvrez l’émission et touchez le crayon dans l’en-tête. Vous pouvez y restaurer le titre d’origine.</p>
+      <h3>Actualiser</h3>
+      <p>Tirez vers le bas dans la bibliothèque ou touchez le bouton d’actualisation. L’app actualise aussi au lancement
+        et au retour après 15 minutes.</p>
+    </div>
+    <div class="card">
+      <h2>Lecture</h2>
+      <p>La lecture continue écran éteint via un service de premier plan Android. Les commandes sur l’écran verrouillé
+        et les boutons du casque fonctionnent. Le lecteur offre la vitesse (0,8–2×), les sauts de ±10 s, les chapitres,
+        le minuteur de sommeil, les favoris et la file intelligente.</p>
+      <p>Un lien externe <code>podnook://play/latest</code> ouvre directement le lecteur.</p>
+    </div>
+    <div class="card">
+      <h2>Téléchargements</h2>
+      <p>Les téléchargements reprennent après interruption. Réglages propose <strong>Télécharger en Wi-Fi uniquement</strong>
+        (désactivé par défaut) et une limite de vitesse. L’onglet Téléchargements affiche les éléments en attente, en pause
+        et en échec ; toucher le nombre d’échecs relance tout.</p>
+    </div>
+    <div class="card">
+      <h2>Actualisation en arrière-plan</h2>
+      <p><strong>Actualiser en arrière-plan</strong> est désactivé par défaut. Activé, WorkManager récupère vos flux
+        toutes les quelques heures sur n’importe quel réseau. Android peut retarder ou ignorer la tâche en mode
+        économie d’énergie ; désactiver l’interrupteur l’annule. Il n’y a ni notification locale ni récap hebdomadaire sous Android.</p>
+    </div>
+    <div class="card">
+      <h2>Favoris, bibliothèque, réglages</h2>
+      <p>La barre de navigation Material 3 bascule entre bibliothèque, favoris, téléchargements et réglages
+        (barre latérale sur grand écran). Les puces filtrent par non écouté, téléchargé et favori ; les émissions se trient
+        par plus récent, plus ancien ou plus court. Les réglages exportent l’OPML dans le stockage de l’app, vident le cache
+        et affichent les liens Confidentialité/Assistance.</p>
+    </div>
+    <div class="card">
+      <h2>Statistiques</h2>
+      <p>Graphiques hebdomadaires, mensuels et semestriels. Glissez pour parcourir les autres semaines.
+        Tout est calculé localement.</p>
+    </div>
+    <div class="card">
+      <h2>Dépannage</h2>
+      <table>
+        <tr><th>Problème</th><th>Solution</th></tr>
+        <tr><td>Téléchargements bloqués « en attente du Wi-Fi »</td><td>Désactivez <em>Télécharger en Wi-Fi uniquement</em> dans Réglages ou connectez-vous au Wi-Fi.</td></tr>
+        <tr><td>Téléchargement interrompu</td><td>Touchez Réessayer ; PodNook reprend ou relance si l’hôte ne gère pas la reprise.</td></tr>
+        <tr><td>L’actualisation en arrière-plan ne se déclenche jamais</td><td>Vérifiez l’interrupteur ; l’optimisation batterie peut retarder la tâche. L’actualisation au lancement fonctionne toujours.</td></tr>
+        <tr><td>Application lente ou écran noir</td><td>Installez l’APK Release ; les builds Debug sont compilés à la volée et beaucoup plus lents.</td></tr>
+      </table>
+    </div>
+    <div class="card">
+      <h2>FAQ</h2>
+      <p><strong>PodNook collecte-t-il des données ?</strong> Non — pas de compte, suivi, pub ni analyse. Voir
+        <a href="./index_android.html">Confidentialité</a>.</p>
+      <p><strong>Android Auto, synchronisation, partage OPML, widget ou Siri ?</strong> Pas dans la version Android.
+        Minuteur, chapitres, files intelligentes et liens profonds sont pris en charge.</p>
+    </div>
+    <div class="card">
+      <h2>Contact</h2>
+      <p>Écrivez à <a href="mailto:vegaodm@outlook.com">vegaodm@outlook.com</a> avec la version Android, la version
+        de PodNook (Réglages → Version), l’URL du flux et les étapes. Les captures aident.</p>
+    </div>
+
+  </div>
+
+
+  <div data-lang="it" hidden>
+
+    <div class="card hero">
+      <h2>Hai bisogno di aiuto?</h2>
+      <p>PodNook per Android è disponibile in italiano, inglese, tedesco, francese e cinese.
+        La maggior parte delle domande è qui sotto. Altrimenti scrivi a
+        <a href="mailto:vegaodm@outlook.com">vegaodm@outlook.com</a> con la versione Android, l’URL del feed e i passaggi precedenti.</p>
+    </div>
+    <div class="card">
+      <h2>Primi passi</h2>
+      <h3>Iscriversi a un podcast</h3>
+      <p>Nella libreria tocca <strong>+</strong>, incolla un URL RSS/Atom e scegli <strong>Iscriviti</strong>.
+        Il feed viene scaricato una volta e salvato localmente.</p>
+      <h3>Importare un OPML</h3>
+      <p>Impostazioni → <strong>Importa OPML</strong>, poi scegli il file con il selettore Android.
+        Vengono importati tre feed alla volta; gli show già presenti sono ignorati e quelli in errore elencati alla fine.</p>
+      <h3>Rinominare uno show</h3>
+      <p>Apri lo show e tocca la matita nell’intestazione. Lì puoi ripristinare il titolo originale.</p>
+      <h3>Aggiornare</h3>
+      <p>Scorri verso il basso nella libreria o tocca il pulsante di aggiornamento. L’app aggiorna anche all’avvio
+        e al ritorno dopo 15 minuti.</p>
+    </div>
+    <div class="card">
+      <h2>Riproduzione</h2>
+      <p>La riproduzione continua a schermo spento tramite un servizio di primo piano Android. Comandi sullo schermo
+        bloccato e tasti della cuffia funzionano. Il player offre velocità (0,8–2×), salti di ±10 s, capitoli,
+        timer di sonno, preferiti e coda intelligente.</p>
+      <p>Un link esterno <code>podnook://play/latest</code> apre direttamente il player.</p>
+    </div>
+    <div class="card">
+      <h2>Download</h2>
+      <p>I download riprendono dopo le interruzioni. Impostazioni offre <strong>Scarica solo in Wi-Fi</strong>
+        (disattivato per impostazione predefinita) e un limite di velocità. La scheda Download mostra elementi in attesa,
+        in pausa e in errore; toccando il conteggio errori si riprovano tutti.</p>
+    </div>
+    <div class="card">
+      <h2>Aggiornamento in background</h2>
+      <p><strong>Aggiorna in background</strong> è disattivato per impostazione predefinita. Se attivato, WorkManager
+        recupera i feed ogni poche ore su qualsiasi rete. Android può ritardare o saltare l’attività in risparmio energetico;
+        disattivando l’interruttore viene annullata. Su Android non ci sono notifiche locali né riepilogo settimanale.</p>
+    </div>
+    <div class="card">
+      <h2>Preferiti, libreria, impostazioni</h2>
+      <p>La barra di navigazione Material 3 passa tra libreria, preferiti, download e impostazioni
+        (barra laterale su schermi larghi). Le chip filtrano per non ascoltato, scaricato e preferiti; gli show si ordinano
+        per più recente, più vecchio o più breve. Le impostazioni esportano l’OPML nella memoria dell’app, svuotano la cache
+        e mostrano i link Privacy/Assistenza.</p>
+    </div>
+    <div class="card">
+      <h2>Statistiche</h2>
+      <p>Grafici settimanali, mensili e semestrali. Scorri per vedere altre settimane. Tutto è calcolato localmente.</p>
+    </div>
+    <div class="card">
+      <h2>Risoluzione problemi</h2>
+      <table>
+        <tr><th>Problema</th><th>Soluzione</th></tr>
+        <tr><td>Download bloccati « in attesa del Wi-Fi »</td><td>Disattiva <em>Scarica solo in Wi-Fi</em> nelle impostazioni o connettiti al Wi-Fi.</td></tr>
+        <tr><td>Download interrotto</td><td>Tocca Riprova; PodNook riprende oppure ricomincia se l’host non supporta la ripresa.</td></tr>
+        <tr><td>L’aggiornamento in background non parte mai</td><td>Controlla l’interruttore; il risparmio energetico può ritardarlo. L’aggiornamento all’avvio funziona comunque.</td></tr>
+        <tr><td>App lenta o schermo nero</td><td>Installa l’APK Release; le build Debug sono compilate al volo e molto più lente.</td></tr>
+      </table>
+    </div>
+    <div class="card">
+      <h2>Domande frequenti</h2>
+      <p><strong>PodNook raccoglie dati?</strong> No — nessun account, tracciamento, pubblicità o analisi. Vedi
+        <a href="./index_android.html">Privacy</a>.</p>
+      <p><strong>Android Auto, sincronizzazione, condivisione OPML, widget o Siri?</strong> Non disponibili nella versione Android.
+        Timer, capitoli, code intelligenti e link profondi sono supportati.</p>
+    </div>
+    <div class="card">
+      <h2>Contatti</h2>
+      <p>Scrivi a <a href="mailto:vegaodm@outlook.com">vegaodm@outlook.com</a> indicando versione Android, versione
+        di PodNook (Impostazioni → Versione), URL del feed e passaggi. Le schermate aiutano.</p>
+    </div>
+
+  </div>
+
+
+<script>
+  (function () {
+    var langs = ['en', 'zh', 'de', 'fr', 'it'];
+    var buttons = {};
+    langs.forEach(function (l) { buttons[l] = document.getElementById('btn-' + l); });
+    var sections = document.querySelectorAll('[data-lang]');
+    var title = document.getElementById('pageTitle');
+    var updated = document.getElementById('pageUpdated');
+    var strings = {
+      en: { title: 'Support', updated: 'Version 1.5.2 · Last updated: December 14, 2026' },
+      zh: { title: '支持', updated: '版本 1.5.2 · 最后更新：2026 年 12 月 14 日' },
+      de: { title: 'Support', updated: 'Version 1.5.2 · Zuletzt aktualisiert: 14. Dezember 2026' },
+      fr: { title: 'Assistance', updated: 'Version 1.5.2 · Dernière mise à jour : 14 décembre 2026' },
+      it: { title: 'Assistenza', updated: 'Versione 1.5.2 · Ultimo aggiornamento: 14 dicembre 2026' }
+    };
+
+    function apply(lang) {
+      sections.forEach(function (s) { s.hidden = s.getAttribute('data-lang') !== lang; });
+      langs.forEach(function (l) { buttons[l].setAttribute('aria-pressed', String(l === lang)); });
+      title.textContent = strings[lang].title;
+      updated.textContent = strings[lang].updated;
+      document.documentElement.lang = lang === 'zh' ? 'zh-Hans' : lang;
+      document.title = strings[lang].title + ' · PodNook';
+      try { localStorage.setItem('podnook-lang', lang); } catch (e) {}
+    }
+
+    langs.forEach(function (l) {
+      buttons[l].addEventListener('click', function () { apply(l); });
+    });
+
+    var stored = null;
+    try { stored = localStorage.getItem('podnook-lang'); } catch (e) {}
+    var nav = (navigator.language || 'en').toLowerCase();
+    var guess = nav.indexOf('zh') === 0 ? 'zh'
+      : nav.indexOf('de') === 0 ? 'de'
+      : nav.indexOf('fr') === 0 ? 'fr'
+      : nav.indexOf('it') === 0 ? 'it' : 'en';
+    apply(stored && strings[stored] ? stored : guess);
+  })();
+</script>
+</body>
+</html>

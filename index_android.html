@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy · PodNook</title>
+<meta name="description" content="PodNook privacy policy: no account, no tracking, no analytics. Subscriptions, progress and downloads stay on your device.">
+<meta name="theme-color" content="#0A5BFF">
+<style>
+  :root {
+    --bg: #f5f5f7; --card: #ffffff; --text: #1d1d1f; --muted: #6e6e73;
+    --accent: #0a5bff; --border: #d2d2d7; --chip: #eef2ff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0b0b10; --card: #16161c; --text: #f5f5f7; --muted: #9a9aa5;
+      --accent: #7db4ff; --border: #2a2a32; --chip: #1b2440;
+    }
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: var(--bg); color: var(--text); line-height: 1.7;
+    -webkit-text-size-adjust: 100%; padding: 0 16px 60px;
+  }
+  .container { max-width: 760px; margin: 0 auto; }
+  header { text-align: center; padding: 44px 0 18px; }
+  header .logo { font-size: 14px; font-weight: 700; color: var(--accent); letter-spacing: 1.5px; text-transform: uppercase; }
+  header h1 { font-size: 30px; font-weight: 700; margin-top: 10px; letter-spacing: -0.6px; }
+  header .updated { margin-top: 8px; font-size: 13px; color: var(--muted); }
+  .langbar { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; padding: 4px 0 22px; }
+  .langbar button {
+    font: inherit; font-size: 12.5px; font-weight: 600; cursor: pointer;
+    padding: 6px 13px; border-radius: 999px;
+    border: 1px solid var(--border); background: var(--card); color: var(--muted);
+  }
+  .langbar button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: 28px 26px; margin-bottom: 16px; }
+  .summary { background: var(--chip); border-color: transparent; }
+  .summary ul { list-style: none; display: grid; gap: 10px; }
+  .summary li { padding-left: 26px; position: relative; font-weight: 500; }
+  .summary li::before { content: "✓"; position: absolute; left: 0; top: 0; color: var(--accent); font-weight: 700; }
+  h2 { font-size: 19px; font-weight: 700; margin: 26px 0 10px; letter-spacing: -0.2px; }
+  .card h2:first-child { margin-top: 0; }
+  p, li { font-size: 15px; }
+  p + p { margin-top: 10px; }
+  ul { margin: 8px 0 0 22px; }
+  li + li { margin-top: 6px; }
+  code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; padding: 1px 5px; border-radius: 5px; background: var(--chip); }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .muted { color: var(--muted); font-size: 13.5px; }
+  table { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 14px; }
+  th, td { text-align: left; padding: 9px 8px; border-bottom: 1px solid var(--border); vertical-align: top; }
+  th { font-weight: 600; color: var(--muted); font-size: 12.5px; text-transform: uppercase; letter-spacing: 0.4px; }
+  footer { text-align: center; color: var(--muted); font-size: 13px; padding-top: 26px; }
+  footer a { margin: 0 6px; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <div class="logo">PodNook</div>
+    <h1 id="pageTitle">Privacy Policy</h1>
+    <div class="updated" id="pageUpdated">Version 1.5.2 · Last updated: December 7, 2026</div>
+  </header>
+
+  <div class="langbar" role="group" aria-label="Language">
+    <button type="button" id="btn-en" aria-pressed="true">English</button>
+    <button type="button" id="btn-zh" aria-pressed="false">中文</button>
+    <button type="button" id="btn-de" aria-pressed="false">Deutsch</button>
+    <button type="button" id="btn-fr" aria-pressed="false">Français</button>
+    <button type="button" id="btn-it" aria-pressed="false">Italiano</button>
+  </div>
+
+
+  <!-- ============================ ENGLISH ============================ -->
+  <div data-lang="en">
+
+    <div class="card summary">
+      <h2 style="margin-top:0">The short version</h2>
+      <ul>
+        <li>No account, no sign-in, no tracking, no ads, no analytics SDK.</li>
+        <li>Subscriptions, listening progress and downloads stay on this device.</li>
+        <li>Network requests happen only for the feeds and audio you choose.</li>
+        <li>No local notifications on Android. Deleting the app deletes everything.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h2>1. Who we are</h2>
+      <p>PodNook is an independent podcast player for Android. “PodNook”, “we” and “us” refer to the developer.
+        Questions: <a href="mailto:vegaodm@outlook.com">vegaodm@outlook.com</a>.</p>
+    </div>
+    <div class="card">
+      <h2>2. Data we collect</h2>
+      <p><strong>None.</strong> No account system, no name, email or phone number requested, and no analytics,
+        advertising, attribution or crash-reporting SDK.</p>
+      <table>
+        <tr><th>Category</th><th>Collected by PodNook?</th></tr>
+        <tr><td>Contact info, name, email</td><td>No</td></tr>
+        <tr><td>Identifiers (device ID, advertising ID)</td><td>No</td></tr>
+        <tr><td>Usage data / analytics</td><td>No</td></tr>
+        <tr><td>Diagnostics</td><td>No SDK; Google Play may show crash reports you choose to share.</td></tr>
+        <tr><td>Location, contacts, photos, health</td><td>No</td></tr>
+        <tr><td>Purchases</td><td>No in-app purchases.</td></tr>
+      </table>
+      <p class="muted" style="margin-top:12px">Matches the Google Play Data safety declaration: no data collected.</p>
+    </div>
+    <div class="card">
+      <h2>3. Data stored on your device</h2>
+      <ul>
+        <li>Feeds: URL, title, author, artwork URL, description and cache headers.</li>
+        <li>Episodes: titles, show notes, audio URLs, durations, dates, listening position and finished flag.</li>
+        <li>Queue, playback speed and library settings.</li>
+        <li>Downloaded audio, cached artwork and favorites.</li>
+      </ul>
+      <p>Everything lives in the app’s private Android storage. Deleting the app removes it; backups are controlled
+        by you and your device/OS provider. OPML import uses the system file picker — PodNook does not expose a public folder.</p>
+    </div>
+    <div class="card">
+      <h2>4. What leaves your device</h2>
+      <ul>
+        <li><strong>Refreshing a feed</strong> — the podcast host sees your IP, a <code>PodNook/1.5.2 (Android)</code>
+          user agent, the request time and conditional headers such as <code>If-None-Match</code>.</li>
+        <li><strong>Downloading or streaming audio/artwork</strong> — requests go to the media URLs in the feed,
+          with HTTP Range headers when resuming.</li>
+        <li><strong>Background refresh (optional)</strong> — every few hours it fetches the same feeds on any network,
+          with the same user agent. Android may delay it; turning it off stops all background traffic.</li>
+        <li><strong>Deep links</strong> — <code>podnook://</code> links open the player on this device; no server is involved.</li>
+        <li><strong>Opening a link</strong> — privacy and support pages open in your browser.</li>
+      </ul>
+      <p>We run no server, do not proxy your requests and never receive your library, history or device information.
+        There is no push server and no local notification feature on Android.</p>
+    </div>
+    <div class="card">
+      <h2>5. Background audio, files and permissions</h2>
+      <p>PodNook uses an Android foreground service of type <code>mediaPlayback</code> so playback and lock-screen
+        controls keep working. It declares only <code>INTERNET</code>, <code>WAKE_LOCK</code>,
+        <code>FOREGROUND_SERVICE</code> and <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code>. It does not request
+        microphone, camera, location, contacts, photos, health or motion access. Cleartext traffic is allowed for
+        podcast hosts that do not support HTTPS. OPML files you pick are read on-device only.</p>
+    </div>
+    <div class="card">
+      <h2>6. Third-party components</h2>
+      <p>Built with open-source software: Flutter, material_ui, just_audio, audio_service, audio_session, sqflite,
+        Dio, the Dart <code>xml</code> package, file_picker, url_launcher and workmanager. They collect nothing for us.
+        Podcast audio, artwork and show notes belong to their publishers; their own practices apply when your device
+        contacts their servers.</p>
+    </div>
+    <div class="card">
+      <h2>7. Retention and deleting your data</h2>
+      <ul>
+        <li>Unsubscribe: the show’s episodes, queue entries and downloads are removed.</li>
+        <li>Settings → <em>Delete All Downloads</em> / <em>Clear Artwork Cache</em> remove files and images.</li>
+        <li>Delete the app: Android removes the whole library, database and downloads.</li>
+      </ul>
+      <p>No account and no server copy means nothing else needs deleting.</p>
+    </div>
+    <div class="card">
+      <h2>8. Children, security and changes</h2>
+      <p>PodNook is not directed to children under 13. It plays third-party podcasts we neither moderate nor control;
+        shows may contain explicit language or mature themes.</p>
+      <p>All data stays in the Android app sandbox; network requests use HTTPS where the host supports it. PodNook
+        stores no passwords, tokens or payment details. If a future version changes data handling, this page is
+        updated first and the date above changes.</p>
+    </div>
+    <div class="card">
+      <h2>9. Contact</h2>
+      <p>Email: <a href="mailto:vegaodm@outlook.com">vegaodm@outlook.com</a><br>
+        Support and FAQ: <a href="./support_android.html">vegaodm.github.io/PodNook/support_android.html</a></p>
+    </div>
+
+  </div>
+
+
+  <div data-lang="zh" hidden>
+
+    <div class="card summary">
+      <h2 style="margin-top:0">一句话版本</h2>
+      <ul>
+        <li>无账号、无登录、无跟踪、无广告、无分析 SDK。</li>
+        <li>订阅、播放进度和下载全部留在本机。</li>
+        <li>只有你主动请求的 feed 与音频会产生网络请求。</li>
+        <li>安卓版没有本地通知；删除应用即清除所有数据。</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h2>1. 关于我们</h2>
+      <p>PodNook 是一款独立开发的 Android 播客播放器。
+        “PodNook”、"我们"指应用开发者。联系：<a href="mailto:vegaodm@outlook.com">vegaodm@outlook.com</a>。</p>
+    </div>
+    <div class="card">
+      <h2>2. 我们收集哪些数据</h2>
+      <p><strong>不收集任何数据。</strong> 没有账号体系，不要求姓名、邮箱或电话号码，也不含分析、广告、归因或崩溃上报 SDK。</p>
+      <table>
+        <tr><th>类型</th><th>PodNook 是否收集</th></tr>
+        <tr><td>联系方式、姓名、邮箱</td><td>否</td></tr>
+        <tr><td>标识符（设备 ID、广告 ID）</td><td>否</td></tr>
+        <tr><td>使用数据 / 分析</td><td>否</td></tr>
+        <tr><td>诊断 / 崩溃日志</td><td>无 SDK；仅在你主动分享时 Google Play 可能提供崩溃报告。</td></tr>
+        <tr><td>位置、通讯录、照片、健康</td><td>否</td></tr>
+        <tr><td>购买</td><td>无应用内购买。</td></tr>
+      </table>
+      <p class="muted" style="margin-top:12px">与 Google Play 数据安全表单"未收集数据"一致。</p>
+    </div>
+    <div class="card">
+      <h2>3. 保存在设备上的数据</h2>
+      <ul>
+        <li>订阅：URL、标题、作者、封面地址、简介与缓存头。</li>
+        <li>单集：标题、节目说明、音频地址、时长、日期、播放进度与已听完标记。</li>
+        <li>队列、播放速度和资料库设置。</li>
+        <li>下载的音频、封面缓存和收藏。</li>
+      </ul>
+      <p>全部位于应用私有存储；删除应用即清除。备份由你和设备/系统提供方控制。OPML 通过系统文件选择器导入，PodNook 不暴露公共文件夹。</p>
+    </div>
+    <div class="card">
+      <h2>4. 哪些数据会离开设备</h2>
+      <ul>
+        <li><strong>刷新订阅</strong>：托管方会看到你的 IP、<code>PodNook/1.5.2 (Android)</code> 用户代理、请求时间和 <code>If-None-Match</code> 等条件请求头。</li>
+        <li><strong>下载或流式播放音频/封面</strong>：请求发往 feed 中的媒体地址，续传时带 HTTP Range 头。</li>
+        <li><strong>后台刷新（可选）</strong>：每数小时在任意网络下请求相同 feed，用户代理相同；系统可能延迟；关闭后不再有后台请求。</li>
+        <li><strong>深链</strong>：<code>podnook://</code> 链接在本机打开播放器，不涉及服务器。</li>
+        <li><strong>打开链接</strong>：隐私与支持页面在浏览器中打开。</li>
+      </ul>
+      <p>我们没有服务器、不代理你的请求，也收不到你的资料库、历史或设备信息。安卓版没有推送服务器，也没有本地通知功能。</p>
+    </div>
+    <div class="card">
+      <h2>5. 后台音频、文件与权限</h2>
+      <p>PodNook 使用 <code>mediaPlayback</code> 类型的前台服务，让锁屏后播放与控制继续工作。仅声明
+        <code>INTERNET</code>、<code>WAKE_LOCK</code>、<code>FOREGROUND_SERVICE</code> 和
+        <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code> 权限；不申请麦克风、相机、位置、通讯录、照片、健康或运动权限。
+        对不支持 HTTPS 的播客主机允许明文流量。你选择的 OPML 仅在本机读取。</p>
+    </div>
+    <div class="card">
+      <h2>6. 第三方组件</h2>
+      <p>基于开源组件构建：Flutter、material_ui、just_audio、audio_service、audio_session、sqflite、Dio、Dart <code>xml</code>、
+        file_picker、url_launcher 和 workmanager；它们不为我们收集数据。播客音频、封面与节目说明归其发布者所有。</p>
+    </div>
+    <div class="card">
+      <h2>7. 数据保留与删除</h2>
+      <ul>
+        <li>取消订阅：移除该节目的单集、队列项和下载。</li>
+        <li>设置 → 删除所有下载 / 清除封面缓存：删除文件和图片。</li>
+        <li>删除应用：Android 移除整个资料库、数据库和下载。</li>
+      </ul>
+      <p>无账号、无服务端副本，因此没有其他需要删除的内容。</p>
+    </div>
+    <div class="card">
+      <h2>8. 儿童、安全与政策更新</h2>
+      <p>PodNook 不面向 13 岁以下儿童。它播放我们既不审核也不控制的第三方播客，内容可能包含成人主题。</p>
+      <p>所有数据位于 Android 应用沙盒；托管方支持时使用 HTTPS；不保存密码、令牌或支付信息。若未来版本改变数据处理方式，
+        会先更新本页面并修改上方日期。</p>
+    </div>
+    <div class="card">
+      <h2>9. 联系方式</h2>
+      <p>邮箱：<a href="mailto:vegaodm@outlook.com">vegaodm@outlook.com</a><br>
+        支持与 FAQ：<a href="./support_android.html">vegaodm.github.io/PodNook/support_android.html</a></p>
+    </div>
+
+  </div>
+
+
+  <div data-lang="de" hidden>
+
+    <div class="card summary">
+      <h2 style="margin-top:0">Kurz gesagt</h2>
+      <ul>
+        <li>Kein Konto, keine Anmeldung, kein Tracking, keine Werbung, kein Analyse-SDK.</li>
+        <li>Abonnements, Hörfortschritt und Downloads bleiben auf diesem Gerät.</li>
+        <li>Netzwerkzugriffe gibt es nur für die von dir gewählten Feeds und Audiodateien.</li>
+        <li>Unter Android keine lokalen Benachrichtigungen. App löschen heißt: alles löschen.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h2>1. Wer wir sind</h2>
+      <p>PodNook ist ein unabhängiger Podcast-Player für Android. Fragen: <a href="mailto:vegaodm@outlook.com">vegaodm@outlook.com</a>.</p>
+    </div>
+    <div class="card">
+      <h2>2. Welche Daten wir erheben</h2>
+      <p><strong>Keine.</strong> Kein Kontosystem, keine Abfrage von Name, E-Mail oder Telefonnummer, keine Analyse-,
+        Werbe-, Zuordnungs- oder Absturzbericht-SDKs.</p>
+      <table>
+        <tr><th>Kategorie</th><th>Von PodNook erhoben?</th></tr>
+        <tr><td>Kontaktdaten, Name, E-Mail</td><td>Nein</td></tr>
+        <tr><td>Identifikatoren (Geräte-ID, Werbe-ID)</td><td>Nein</td></tr>
+        <tr><td>Nutzungsdaten / Analyse</td><td>Nein</td></tr>
+        <tr><td>Diagnose</td><td>Kein SDK; Google Play kann von dir geteilte Absturzberichte anzeigen.</td></tr>
+        <tr><td>Standort, Kontakte, Fotos, Gesundheit</td><td>Nein</td></tr>
+        <tr><td>Käufe</td><td>Keine In-App-Käufe.</td></tr>
+      </table>
+      <p class="muted" style="margin-top:12px">Entspricht der Google-Play-Angabe „Keine Daten erhoben“.</p>
+    </div>
+    <div class="card">
+      <h2>3. Daten auf deinem Gerät</h2>
+      <ul>
+        <li>Feeds: URL, Titel, Autor, Cover-URL, Beschreibung und Cache-Header.</li>
+        <li>Folgen: Titel, Shownotes, Audio-URLs, Dauer, Datum, Hörposition und „gehört“-Markierung.</li>
+        <li>Warteschlange, Wiedergabegeschwindigkeit und Bibliothekseinstellungen.</li>
+        <li>Heruntergeladene Audiodateien, Cover-Cache und Favoriten.</li>
+      </ul>
+      <p>Alles liegt im privaten App-Speicher; das Löschen der App entfernt es. Backups kontrollierst du und dein
+        Gerät bzw. Betriebssystem. OPML wird über den Systemdatei-Auswähler importiert; es gibt keinen öffentlichen Ordner.</p>
+    </div>
+    <div class="card">
+      <h2>4. Was das Gerät verlässt</h2>
+      <ul>
+        <li><strong>Feed aktualisieren:</strong> Der Host sieht deine IP, den User-Agent <code>PodNook/1.5.2 (Android)</code>,
+          die Uhrzeit und bedingte Header wie <code>If-None-Match</code>.</li>
+        <li><strong>Download/Streaming:</strong> Anfragen gehen an die Medien-URLs im Feed, beim Fortsetzen mit HTTP-Range.</li>
+        <li><strong>Hintergrundaktualisierung (optional):</strong> alle paar Stunden in jedem Netz, gleicher User-Agent;
+          Android kann sie verzögern; Ausschalten stoppt den gesamten Hintergrundverkehr.</li>
+        <li><strong>Deep Links:</strong> <code>podnook://</code> öffnet den Player lokal, ohne Server.</li>
+        <li><strong>Links öffnen:</strong> Datenschutz- und Support-Seite öffnen im Browser.</li>
+      </ul>
+      <p>Wir betreiben keinen Server, proxieren keine Anfragen und erhalten weder Bibliothek noch Verlauf oder Geräteinfos.
+        Es gibt keinen Push-Server und keine lokalen Benachrichtigungen unter Android.</p>
+    </div>
+    <div class="card">
+      <h2>5. Hintergrundaudio, Dateien, Berechtigungen</h2>
+      <p>PodNook nutzt einen Android-Foreground-Dienst vom Typ <code>mediaPlayback</code>, damit Wiedergabe und
+        Sperrbildschirm-Steuerung funktionieren. Es beansprucht nur <code>INTERNET</code>, <code>WAKE_LOCK</code>,
+        <code>FOREGROUND_SERVICE</code> und <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code>. Kein Zugriff auf Mikrofon,
+        Kamera, Standort, Kontakte, Fotos, Gesundheit oder Bewegung. Klartextverkehr ist für Hosts ohne HTTPS erlaubt.
+        Ausgewählte OPML-Dateien werden nur lokal gelesen.</p>
+    </div>
+    <div class="card">
+      <h2>6. Komponenten von Dritten</h2>
+      <p>Open-Source-Komponenten: Flutter, material_ui, just_audio, audio_service, audio_session, sqflite, Dio,
+        Dart-<code>xml</code>, file_picker, url_launcher und workmanager. Sie erheben nichts für uns.
+        Podcast-Inhalte gehören ihren Verlegern, deren Richtlinien beim Kontakt mit deren Servern gelten.</p>
+    </div>
+    <div class="card">
+      <h2>7. Aufbewahrung und Löschen</h2>
+      <ul>
+        <li>Abbestellen: Folgen, Warteschlangeneinträge und Downloads der Sendung werden entfernt.</li>
+        <li>Einstellungen → <em>Alle Downloads löschen</em> / <em>Cover-Cache leeren</em> entfernt Dateien und Bilder.</li>
+        <li>App löschen: Android entfernt Bibliothek, Datenbank und Downloads.</li>
+      </ul>
+      <p>Kein Konto und keine Serverkopie – es gibt nichts weiter zu löschen.</p>
+    </div>
+    <div class="card">
+      <h2>8. Kinder, Sicherheit, Änderungen</h2>
+      <p>PodNook ist nicht für Kinder unter 13 Jahren bestimmt. Es spielt Podcasts Dritter, die wir weder moderieren
+        noch kontrollieren; Inhalte können erwachsene Themen enthalten.</p>
+      <p>Alle Daten bleiben in der Android-App-Sandbox; HTTPS, wo der Host es unterstützt. Keine Passwörter, Tokens
+        oder Zahlungsdaten. Bei Änderungen wird diese Seite zuerst aktualisiert und das Datum oben geändert.</p>
+    </div>
+    <div class="card">
+      <h2>9. Kontakt</h2>
+      <p>E-Mail: <a href="mailto:vegaodm@outlook.com">vegaodm@outlook.com</a><br>
+        Support und FAQ: <a href="./support_android.html">vegaodm.github.io/PodNook/support_android.html</a></p>
+    </div>
+
+  </div>
+
+
+  <div data-lang="fr" hidden>
+
+    <div class="card summary">
+      <h2 style="margin-top:0">En bref</h2>
+      <ul>
+        <li>Aucun compte, aucune connexion, aucun suivi, aucune pub, aucun SDK d’analyse.</li>
+        <li>Abonnements, progression et téléchargements restent sur cet appareil.</li>
+        <li>Le réseau n’est utilisé que pour les flux et l’audio que vous choisissez.</li>
+        <li>Aucune notification locale sous Android. Supprimer l’app supprime tout.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h2>1. Qui nous sommes</h2>
+      <p>PodNook est un lecteur de podcasts indépendant pour Android. Contact : <a href="mailto:vegaodm@outlook.com">vegaodm@outlook.com</a>.</p>
+    </div>
+    <div class="card">
+      <h2>2. Données collectées</h2>
+      <p><strong>Aucune.</strong> Aucun système de compte, aucune demande de nom, e-mail ou téléphone, aucun SDK
+        d’analyse, de publicité, d’attribution ou de rapport de plantage.</p>
+      <table>
+        <tr><th>Catégorie</th><th>Collecté par PodNook ?</th></tr>
+        <tr><td>Coordonnées, nom, e-mail</td><td>Non</td></tr>
+        <tr><td>Identifiants (appareil, publicité)</td><td>Non</td></tr>
+        <tr><td>Données d’usage / analyse</td><td>Non</td></tr>
+        <tr><td>Diagnostics</td><td>Aucun SDK ; Google Play peut afficher les plantages que vous choisissez de partager.</td></tr>
+        <tr><td>Position, contacts, photos, santé</td><td>Non</td></tr>
+        <tr><td>Achats</td><td>Aucun achat intégré.</td></tr>
+      </table>
+      <p class="muted" style="margin-top:12px">Conforme à la déclaration Google Play « Aucune donnée collectée ».</p>
+    </div>
+    <div class="card">
+      <h2>3. Données stockées sur l’appareil</h2>
+      <ul>
+        <li>Flux : URL, titre, auteur, URL de couverture, description et en-têtes de cache.</li>
+        <li>Épisodes : titres, notes, URLs audio, durées, dates, position d’écoute et indicateur « terminé ».</li>
+        <li>File d’attente, vitesse de lecture et réglages de la bibliothèque.</li>
+        <li>Audio téléchargé, cache de couvertures et favoris.</li>
+      </ul>
+      <p>Tout réside dans le stockage privé de l’app. Supprimer l’app efface tout ; les sauvegardes dépendent de vous
+        et de votre appareil/système. L’import OPML utilise le sélecteur de fichiers du système : aucun dossier public n’est exposé.</p>
+    </div>
+    <div class="card">
+      <h2>4. Ce qui quitte l’appareil</h2>
+      <ul>
+        <li><strong>Actualisation d’un flux :</strong> l’hébergeur voit votre IP, l’agent <code>PodNook/1.5.2 (Android)</code>,
+          l’heure et des en-têtes conditionnels comme <code>If-None-Match</code>.</li>
+        <li><strong>Téléchargement/lecture :</strong> requêtes vers les URL du flux, avec en-tête HTTP Range lors d’une reprise.</li>
+        <li><strong>Actualisation en arrière-plan (facultative) :</strong> toutes les quelques heures, sur n’importe quel
+          réseau, avec le même agent ; Android peut la retarder ; la désactiver arrête tout trafic en arrière-plan.</li>
+        <li><strong>Liens profonds :</strong> <code>podnook://</code> ouvre le lecteur localement, sans serveur.</li>
+        <li><strong>Ouverture d’un lien :</strong> les pages Confidentialité et Assistance s’ouvrent dans le navigateur.</li>
+      </ul>
+      <p>Nous n’exploitons aucun serveur, ne proxifions aucune requête et ne recevons ni bibliothèque, ni historique,
+        ni information d’appareil. Pas de serveur push et aucune notification locale sous Android.</p>
+    </div>
+    <div class="card">
+      <h2>5. Audio en arrière-plan, fichiers, autorisations</h2>
+      <p>PodNook utilise un service de premier plan Android de type <code>mediaPlayback</code> pour maintenir la lecture
+        et les commandes sur l’écran verrouillé. Il ne demande que <code>INTERNET</code>, <code>WAKE_LOCK</code>,
+        <code>FOREGROUND_SERVICE</code> et <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code>. Aucun accès au micro,
+        à l’appareil photo, à la position, aux contacts, aux photos, à la santé ou aux mouvements. Le trafic en clair
+        est autorisé pour les hôtes sans HTTPS. Les fichiers OPML choisis sont lus uniquement localement.</p>
+    </div>
+    <div class="card">
+      <h2>6. Composants tiers</h2>
+      <p>Construit avec des logiciels open source : Flutter, material_ui, just_audio, audio_service, audio_session,
+        sqflite, Dio, le paquet Dart <code>xml</code>, file_picker, url_launcher et workmanager. Ils ne collectent rien pour nous.
+        L’audio, les couvertures et les notes appartiennent à leurs éditeurs, dont les pratiques s’appliquent.</p>
+    </div>
+    <div class="card">
+      <h2>7. Conservation et suppression</h2>
+      <ul>
+        <li>Se désabonner : épisodes, file d’attente et téléchargements de l’émission sont supprimés.</li>
+        <li>Réglages → <em>Supprimer tous les téléchargements</em> / <em>Effacer le cache des couvertures</em>.</li>
+        <li>Supprimer l’app : Android efface bibliothèque, base de données et téléchargements.</li>
+      </ul>
+      <p>Aucun compte ni copie serveur : rien d’autre à supprimer.</p>
+    </div>
+    <div class="card">
+      <h2>8. Enfants, sécurité, modifications</h2>
+      <p>PodNook ne s’adresse pas aux enfants de moins de 13 ans. Il lit des podcasts tiers que nous ne modérons pas ;
+        certains contenus peuvent être réservés aux adultes.</p>
+      <p>Les données restent dans le bac à sable Android ; HTTPS quand l’hôte le permet. Aucun mot de passe, jeton
+        ou paiement stocké. Si le traitement des données change, cette page est mise à jour en premier et la date ci-dessus change.</p>
+    </div>
+    <div class="card">
+      <h2>9. Contact</h2>
+      <p>E-mail : <a href="mailto:vegaodm@outlook.com">vegaodm@outlook.com</a><br>
+        Assistance et FAQ : <a href="./support_android.html">vegaodm.github.io/PodNook/support_android.html</a></p>
+    </div>
+
+  </div>
+
+
+  <div data-lang="it" hidden>
+
+    <div class="card summary">
+      <h2 style="margin-top:0">In breve</h2>
+      <ul>
+        <li>Nessun account, accesso, tracciamento, pubblicità o SDK di analisi.</li>
+        <li>Abbonamenti, avanzamento e download restano su questo dispositivo.</li>
+        <li>La rete viene usata solo per i feed e l’audio che scegli.</li>
+        <li>Su Android non ci sono notifiche locali. Eliminando l’app si cancella tutto.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h2>1. Chi siamo</h2>
+      <p>PodNook è un lettore di podcast indipendente per Android. Contatti: <a href="mailto:vegaodm@outlook.com">vegaodm@outlook.com</a>.</p>
+    </div>
+    <div class="card">
+      <h2>2. Dati raccolti</h2>
+      <p><strong>Nessuno.</strong> Nessun sistema di account, nessuna richiesta di nome, e-mail o telefono, nessun SDK
+        di analisi, pubblicità, attribuzione o crash report.</p>
+      <table>
+        <tr><th>Categoria</th><th>Raccolto da PodNook?</th></tr>
+        <tr><td>Contatti, nome, e-mail</td><td>No</td></tr>
+        <tr><td>Identificatori (dispositivo, pubblicità)</td><td>No</td></tr>
+        <tr><td>Dati d’uso / analisi</td><td>No</td></tr>
+        <tr><td>Diagnostica</td><td>Nessun SDK; Google Play può mostrare i crash che scegli di condividere.</td></tr>
+        <tr><td>Posizione, contatti, foto, salute</td><td>No</td></tr>
+        <tr><td>Acquisti</td><td>Nessun acquisto in-app.</td></tr>
+      </table>
+      <p class="muted" style="margin-top:12px">Coerente con la dichiarazione Google Play « Nessun dato raccolto ».</p>
+    </div>
+    <div class="card">
+      <h2>3. Dati salvati sul dispositivo</h2>
+      <ul>
+        <li>Feed: URL, titolo, autore, URL copertina, descrizione e header di cache.</li>
+        <li>Episodi: titoli, note, URL audio, durate, date, posizione di ascolto e flag « ascoltato ».</li>
+        <li>Coda, velocità di riproduzione e impostazioni della libreria.</li>
+        <li>Audio scaricato, cache delle coperture e preferiti.</li>
+      </ul>
+      <p>Tutto risiede nello spazio privato dell’app; eliminandola si cancella. I backup dipendono da te e dal
+        dispositivo/sistema. L’import OPML usa il selettore di file di sistema: non viene esposta alcuna cartella pubblica.</p>
+    </div>
+    <div class="card">
+      <h2>4. Cosa lascia il dispositivo</h2>
+      <ul>
+        <li><strong>Aggiornamento feed:</strong> l’host vede il tuo IP, lo user agent <code>PodNook/1.5.2 (Android)</code>,
+          l’ora e header condizionali come <code>If-None-Match</code>.</li>
+        <li><strong>Download/streaming:</strong> richieste agli URL del feed, con header HTTP Range quando si riprende.</li>
+        <li><strong>Aggiornamento in background (facoltativo):</strong> ogni poche ore su qualsiasi rete, stesso user agent;
+          Android può ritardarlo; disattivandolo cessa tutto il traffico in background.</li>
+        <li><strong>Link profondi:</strong> <code>podnook://</code> apre il lettore localmente, senza server.</li>
+        <li><strong>Apertura link:</strong> le pagine Privacy e Assistenza si aprono nel browser.</li>
+      </ul>
+      <p>Non gestiamo server, non facciamo da proxy e non riceviamo libreria, cronologia o dati del dispositivo.
+        Non esiste un server push né una funzione di notifiche locali su Android.</p>
+    </div>
+    <div class="card">
+      <h2>5. Audio in background, file, autorizzazioni</h2>
+      <p>PodNook usa un servizio in primo piano Android di tipo <code>mediaPlayback</code> per mantenere riproduzione
+        e comandi sullo schermo bloccato. Richiede solo <code>INTERNET</code>, <code>WAKE_LOCK</code>,
+        <code>FOREGROUND_SERVICE</code> e <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code>. Nessun accesso a microfono,
+        fotocamera, posizione, contatti, foto, salute o movimento. Il traffico in chiaro è consentito per gli host senza HTTPS.
+        I file OPML scelti vengono letti solo localmente.</p>
+    </div>
+    <div class="card">
+      <h2>6. Componenti di terze parti</h2>
+      <p>Realizzato con software open source: Flutter, material_ui, just_audio, audio_service, audio_session, sqflite,
+        Dio, il pacchetto Dart <code>xml</code>, file_picker, url_launcher e workmanager. Non raccolgono dati per noi.
+        Audio, copertine e note appartengono ai rispettivi editori, le cui pratiche si applicano contattando i loro server.</p>
+    </div>
+    <div class="card">
+      <h2>7. Conservazione e cancellazione</h2>
+      <ul>
+        <li>Annulla abbonamento: episodi, voci della coda e download dello show vengono rimossi.</li>
+        <li>Impostazioni → <em>Elimina tutti i download</em> / <em>Svuota cache copertine</em> rimuove file e immagini.</li>
+        <li>Elimina l’app: Android rimuove libreria, database e download.</li>
+      </ul>
+      <p>Nessun account e nessuna copia server: non c’è null’altro da cancellare.</p>
+    </div>
+    <div class="card">
+      <h2>8. Bambini, sicurezza, modifiche</h2>
+      <p>PodNook non è rivolto a bambini sotto i 13 anni. Riproduce podcast di terze parti che non moderiamo né
+        controlliamo; alcuni contenuti possono essere per adulti.</p>
+      <p>Tutti i dati restano nella sandbox Android; HTTPS quando l’host lo supporta. Nessuna password, token o dato
+        di pagamento memorizzato. Se in futuro il trattamento dei dati cambierà, questa pagina verrà aggiornata per prima
+        e la data sopra cambierà.</p>
+    </div>
+    <div class="card">
+      <h2>9. Contatti</h2>
+      <p>E-mail: <a href="mailto:vegaodm@outlook.com">vegaodm@outlook.com</a><br>
+        Assistenza e FAQ: <a href="./support_android.html">vegaodm.github.io/PodNook/support_android.html</a></p>
+    </div>
+
+  </div>
+
+
+<script>
+  (function () {
+    var langs = ['en', 'zh', 'de', 'fr', 'it'];
+    var buttons = {};
+    langs.forEach(function (l) { buttons[l] = document.getElementById('btn-' + l); });
+    var sections = document.querySelectorAll('[data-lang]');
+    var title = document.getElementById('pageTitle');
+    var updated = document.getElementById('pageUpdated');
+    var strings = {
+      en: { title: 'Privacy Policy', updated: 'Version 1.5.2 · Last updated: December 7, 2026' },
+      zh: { title: '隐私政策', updated: '版本 1.5.2 · 最后更新：2026 年 12 月 7 日' },
+      de: { title: 'Datenschutz', updated: 'Version 1.5.2 · Zuletzt aktualisiert: 7. Dezember 2026' },
+      fr: { title: 'Confidentialité', updated: 'Version 1.5.2 · Dernière mise à jour : 7 décembre 2026' },
+      it: { title: 'Privacy', updated: 'Versione 1.5.2 · Ultimo aggiornamento: 7 dicembre 2026' }
+    };
+
+    function apply(lang) {
+      sections.forEach(function (s) { s.hidden = s.getAttribute('data-lang') !== lang; });
+      langs.forEach(function (l) { buttons[l].setAttribute('aria-pressed', String(l === lang)); });
+      title.textContent = strings[lang].title;
+      updated.textContent = strings[lang].updated;
+      document.documentElement.lang = lang === 'zh' ? 'zh-Hans' : lang;
+      document.title = strings[lang].title + ' · PodNook';
+      try { localStorage.setItem('podnook-lang', lang); } catch (e) {}
+    }
+
+    langs.forEach(function (l) {
+      buttons[l].addEventListener('click', function () { apply(l); });
+    });
+
+    var stored = null;
+    try { stored = localStorage.getItem('podnook-lang'); } catch (e) {}
+    var nav = (navigator.language || 'en').toLowerCase();
+    var guess = nav.indexOf('zh') === 0 ? 'zh'
+      : nav.indexOf('de') === 0 ? 'de'
+      : nav.indexOf('fr') === 0 ? 'fr'
+      : nav.indexOf('it') === 0 ? 'it' : 'en';
+    apply(stored && strings[stored] ? stored : guess);
+  })();
+</script>
+</body>
+</html>
